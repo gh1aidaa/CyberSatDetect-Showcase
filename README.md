@@ -43,7 +43,7 @@ The system incorporates several security mechanisms to ensure the protection of 
 ### Backend
 
 * Python
-* Flask
+* FastAPI
 
 ### Artificial Intelligence
 
@@ -57,7 +57,7 @@ The system incorporates several security mechanisms to ensure the protection of 
 
 * Pandas
 * NumPy
-* Plotly
+
 
 ## Dataset
 
