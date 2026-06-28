@@ -63,6 +63,21 @@ The system incorporates several security mechanisms to ensure the protection of 
 
 The system was developed and evaluated using real satellite telemetry datasets from NASA (SMAP/MSL) and ESA (OPS-SAT), together with simulated anomaly scenarios including spike, noise, freeze, and drift anomalies.
 
+## Performance
+
+The proposed model achieved the following performance:
+
+- **Model Accuracy:** 96.3%
+- **F1-Score:** 94.9%
+- **False Alarm Rate:** 0.47%
+
+The system is capable of detecting the following anomaly types:
+
+- Spike
+- Noise
+- Freeze
+- Drift
+
 ## Author
 
 **Ghaidaa Alqarni**
