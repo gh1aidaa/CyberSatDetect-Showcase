@@ -80,4 +80,4 @@ The system is capable of detecting the following anomaly types:
 
 ## Author
 
-**Ghaidaa Alqarni**
+**Ghaidaa Algarni**
