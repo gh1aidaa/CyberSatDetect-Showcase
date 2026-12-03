@@ -146,8 +146,10 @@ Once the system is running, users can:
 
 ---
 
-## Author
+## My Contribution
 
-**Ghaidaa Algarni**
+I led the project team and contributed to system and user interface development, model training, and data analysis. I implemented and documented security controls, applied STRIDE threat modeling, and contributed to incident response planning.
 
+## Evaluation Scope
 
+The team used NASA SMAP/MSL and ESA OPS-SAT satellite telemetry and evaluated simulated spike, noise, freeze, and drift anomalies. The same evaluation reported an F1-score of 94.9% and a false alarm rate of 0.47%.
